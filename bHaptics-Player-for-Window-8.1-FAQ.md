@@ -1,3 +1,3 @@
-* When connection betwen bhaptics player and tact device is not successful?
-   * Unpair and pair will reconnect the device.
+* the connection between bhaptics player and tact devices is closed?
+   * Unpair and pair again in the bhaptics player will try to reconnect to the tact device.
 
