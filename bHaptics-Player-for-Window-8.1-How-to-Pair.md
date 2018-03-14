@@ -1,14 +1,14 @@
 ## Pairing and unpairing should be done in windows menu.
 
-* Go to Bluetooth setting
+* Go to 'Bluetooth and other devices settings'
 
 [[images/Searchbar.png|alt=octocat]]
 
-* Choose 'add bluetooth or other devices'
+* Click 'add bluetooth or other device'
 
 [[images/img2.png|alt=octocat]]
 
-* Choose Bluetooth
+* Click 'Bluetooth'
 
 [[images/img3.png|alt=octocat]]
 
