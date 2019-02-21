@@ -1,0 +1,10 @@
+## Firmware update manually
+### Download Firmware update program  
+* http://release.bhaptics.com/firmware-updater/Firmware-Updater.zip
+* execute firmware-updater.exe
+
+### How to use firmware-updater.exe 
+* https://youtu.be/f_Q94a7AIQc
+
+### Caution: select the firmware file as your device type:  
+* For the tactosy2 http://release.bhaptics.com/tactosy2/tactosy2-0.6.zip
