@@ -1,3 +1,18 @@
+## How to build
+* You can use [clion](https://www.jetbrains.com/clion/) to build
+
+* Cmake on windows
+```
+cmake .  // this will generate project folder
+```
+
+* Cmake on Unix
+```
+cmake .
+make
+```
+
+
 ## Haptic Player
 * To simplify device management and feedback calls, this SDK connects to the bHaptics Player, which will manage the devices and send the Haptic signals to each device.
 * This SDK uses a simple web socket to connect to the Player, and so this connection needs to be initialised when the game begins.
