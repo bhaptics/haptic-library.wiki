@@ -1,4 +1,4 @@
-## Firmware update manually
+## Firmware update manually (IN MOST CASES, YOU DON'T USE THIS PROGRAM!!!!!)
 ### Download Firmware update program  
 * http://release.bhaptics.com/firmware-updater/Firmware-Updater.zip
 * execute firmware-updater.exe
