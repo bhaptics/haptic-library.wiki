@@ -19,10 +19,10 @@ Laptop usually has its own bluetooth functionality.
 #### 1. Disable internal bluetooth driver
 ![image](https://user-images.githubusercontent.com/1837913/60664490-0b691180-9e9d-11e9-85ca-befb75c3be45.png)
 
-#### 2. Just plugin bluetooth dongle 
+#### 2. Just plugin the bluetooth dongle 
 ![image](https://user-images.githubusercontent.com/1837913/60665024-533c6880-9e9e-11e9-82e7-ebba6f8cd4e1.png)
 
-#### More about bluetooth dongle
-- Bluetooth dongle is USB2.0 compatible but works well with USB3.0 port too. 
+#### More about the bluetooth dongle
+- The bluetooth dongle is USB 2.0 compatible but works well with USB 3.0 port too. 
 - You don't need to install a driver via CD, Windows system will automatically install.
 - If your dongle is not blinking blue, that means your bluetooth dongle is not working. Please check your device driver and seed if any conflict on your bluetooth driver.
