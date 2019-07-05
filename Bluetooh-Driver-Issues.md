@@ -5,7 +5,11 @@
 #### 1. Make sure bluetooth is enabled  (Setting -> Bluetooth & other devices)
 ![image](https://user-images.githubusercontent.com/1837913/60664143-17080880-9e9c-11e9-9c4a-943851ec2a27.png)
 
-#### 2. Check if your device manager working correctly (Control Panel -> Hardware -> Device Manager)
+#### 2. Restart the computer 
+* Bluetooth driver might not be working sometimes (Windows Update, driver conclict, ETC) 
+* Rebooting the computer might solve the driver problem. 
+
+#### 3. Check if your device manager working correctly (Control Panel -> Hardware -> Device Manager)
 Bluetooth Enumerator and Bluetooth LE enumerator should be enabled.
 ![image](https://user-images.githubusercontent.com/1837913/60665250-f2f9f680-9e9e-11e9-959e-42683d1df05f.png)
 
