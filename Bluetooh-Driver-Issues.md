@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/1837913/60664143-17080880-9e9c-11e9-9c4a-943851ec2a27.png)
 
 #### 2. Restart the computer 
-* Bluetooth driver might not be working sometimes (Windows Update, driver conclict, ETC) 
+* Bluetooth driver might not be working sometimes (Windows Update, driver conclict, or etc.) 
 * Rebooting the computer might solve the driver problem. 
 
 #### 3. Check if your device manager working correctly (Control Panel -> Hardware -> Device Manager)
