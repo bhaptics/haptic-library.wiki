@@ -8,3 +8,4 @@
 
 ### Caution: select the firmware file as your device type:  
 * For the tactosy2 http://release.bhaptics.com/tactosy2/tactosy2-0.6.zip
+* For the tactot http://release.bhaptics.com/tactosy3/tactot3-1.1.zip
