@@ -4,7 +4,26 @@
 (https://assetstore.unity.com/packages/tools/integration/bhaptics-haptic-plugin-76647)
 #### 1.2. Import all the bHaptics Plugins files to your project.
 
-#### 1.3 Build Setting 
+#### 1.3 Setup AndroidManifest.xml (This is for the bluetooth permission)
+* Just copy `Assets/bHapticsManager/Plugins/Android/AndroidManifest-bhaptics.xml` to `Assets/Plugins/Android/AndroidManifest.xml` .
+
+* Or, just add below into your AndroidManifest.xml
+```
+<manifest>
+    <!--Bluetooth related permissions to connect bHaptics devices. -->
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    
+     <!--File related permissions share paring device information with other apps. This is not necessary -->
+     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+</manifest>
+```
+
+
+#### 1.4 Build Setting 
 * Change build setting to Android to enable the bHaptics Widget 
 
 ![image](https://user-images.githubusercontent.com/1837913/69311693-4adba300-0c70-11ea-8b66-7280718e415a.png)
@@ -30,7 +49,9 @@
 
 ![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
 
-* Add UI/EventSystem into your scene 
+* Add UI/EventSystem into your scene to trigger event to the bHaptics widget.
+
+![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
 
 * Adjust the position of the [bHaptics Manager] to locate the desired position of `the bHaptics widget` game object.
 
@@ -40,5 +61,4 @@
 
 
 
-## 3. Build 
 
