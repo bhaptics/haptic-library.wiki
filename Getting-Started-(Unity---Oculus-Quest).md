@@ -5,7 +5,42 @@
 #### 1.2. Import all the bHaptics Plugins files to your project.
 
 #### 1.3 Setup AndroidManifest.xml (This is for the bluetooth permission)
-* Just copy `Assets/bHapticsManager/Plugins/Android/AndroidManifest-bhaptics.xml` to `Assets/Plugins/Android/AndroidManifest.xml` .
+* If you don't have one, make new file to the path `Assets/Plugins/Android/AndroidManifest.xml` .
+```
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.unity3d.player"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="19"
+        android:targetSdkVersion="23" />
+
+    <application
+      android:allowBackup="true"
+      android:label="@string/app_name"
+      android:supportsRtl="true" >
+      <activity android:name="com.unity3d.player.UnityPlayerActivity" android:label="@string/app_name" android:screenOrientation="sensorPortrait" android:launchMode="singleTask" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density" android:hardwareAccelerated="false">
+        <intent-filter>
+          <action android:name="android.intent.action.MAIN" />
+          <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+        <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+      </activity>
+      <meta-data android:name="unityplayer.SkipPermissionsDialog" android:value="true" />
+    </application>
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-feature android:name="android.hardware.vr.headtracking" android:version="1" android:required="true" />
+</manifest>
+
+```
 
 * Or, just add below into your AndroidManifest.xml
 ```
