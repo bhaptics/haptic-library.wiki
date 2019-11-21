@@ -84,11 +84,11 @@
 
 ![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
 
+* Adjust the position and scale of the [bHaptics Manager] to locate the desired position of `the bHaptics widget` game object.
+
 * Add UI/EventSystem into your scene to trigger event to the bHaptics widget.
 
 ![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
-
-* Adjust the position of the [bHaptics Manager] to locate the desired position of `the bHaptics widget` game object.
 
 
 
