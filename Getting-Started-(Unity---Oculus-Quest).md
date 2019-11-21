@@ -17,13 +17,24 @@
 ### 2. How to develop
 #### 2.1. [bHapticsManager] 
 * Add [bHapticsManager] prefab in to your scene. 
-* [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' foler. 
 
-![image](https://user-images.githubusercontent.com/1837913/69308000-c4729180-0c6e-11ea-8d44-86d6c7813601.png)
+> [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' foler. 
+> ![image](https://user-images.githubusercontent.com/1837913/69308000-c4729180-0c6e-11ea-8d44-86d6c7813601.png)
 
-* To see bHaptics widget 
+#### 2.2. Add haptic feedback patterns into your game.
+* Please refer to Section 4(How to use) : https://github.com/bhaptics/haptic-library/tree/master/samples/unity-plugin
 
-* DeviceManager.cs and UI_Manager.cs is related to the widget for the Oculus Quest. 
+
+#### 2.3. How to connect bHaptics devices in the Oculus Quest (bHaptics Widget)
+* The overview of the bHaptics widget is as below.
+
+![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
+
+* Add UI/EventSystem into your scene 
+
+* Adjust the position of the [bHaptics Manager] to locate the desired position of `the bHaptics widget` game object.
+
+
 
 
 
