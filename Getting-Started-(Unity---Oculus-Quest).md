@@ -97,8 +97,8 @@
 
 #### 3.3. Triggering buttons in the scene
 ##### 3.3.1 Pointing based interaction (via raycasting)
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/nbi0LhzIo9Q/0.jpg)](http://www.youtube.com/watch?v=https://youtu.be/3gNBfKqrS3Q)
-* Yotube video https://youtu.be/https://youtu.be/3gNBfKqrS3Q
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3gNBfKqrS3Q/0.jpg)](http://www.youtube.com/watch?v=3gNBfKqrS3Q)
+* Yotube video https://youtu.be/3gNBfKqrS3Q
 
 
 ##### 3.3.2 Collision based interaction (via collision or trigger)
