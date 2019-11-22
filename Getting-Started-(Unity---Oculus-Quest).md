@@ -69,7 +69,7 @@
 ![image](https://user-images.githubusercontent.com/1837913/69312647-e40bb900-0c72-11ea-9384-346a100a692b.png)
 
 
-### 2. How to develop
+### 2. How to setup in your scene
 #### 2.1. [bHapticsManager] 
 * Add the [bHapticsManager] prefab to your scene. 
 
@@ -80,16 +80,24 @@
 * Please refer to Section 4(How to use) : https://github.com/bhaptics/haptic-library/tree/master/samples/unity-plugin
 
 
-#### 2.3. How to connect bHaptics devices with the Oculus Quest (via bHaptics Widget)
+### 3. Interacting with the bHaptics widget with the Oculus Quest
+* You can manage pairing and connection with bHaptics devices via bHaptics Widget
 * The overview of the bHaptics widget is as follows.
 
 ![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
 
-* To place the in-game location of the widget, adjust the position and scale of the [bHapticsManager] and the widget will be spawned underneath it. Ensure that it is in a position where the user can easily see and interact with it.
+#### 3.1. To place the in-game location of the widget, adjust the position and scale of the [bHapticsManager] and the widget will be spawned underneath it. Ensure that it is in a position where the user can easily see and interact with it.
 
-* Add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
+![image](https://user-images.githubusercontent.com/1837913/69388779-5cbf5380-0d0d-11ea-8e23-7aee667ba540.png)
+
+
+#### 3.2. If you don't have one, add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
 
 ![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
 
+#### 3.3. Triggering buttons in the scene
+##### 3.3.1 Pointing based interaction (via raycasting)
 
+
+##### 3.3.2 Touch based interaction (via collision or trigger)
 
