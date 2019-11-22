@@ -96,11 +96,15 @@
 ![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
 
 #### 3.3. Triggering buttons in the scene
-##### 3.3.1 Pointing based interaction (via raycasting)
+* You can download the example package file(https://github.com/bhaptics/quest-unity-example/releases/tag/0.1), or check out github (https://github.com/bhaptics/quest-unity-example)
+
+##### 3.3.1 Pointing based interaction (via raycasting) 
+* located at `Assets/bHaptics/QuestIntegration/Scenes/1. Collision Example.unity`
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3gNBfKqrS3Q/0.jpg)](http://www.youtube.com/watch?v=3gNBfKqrS3Q)
-* Yotube video https://youtu.be/3gNBfKqrS3Q
 
 
-##### 3.3.2 Collision based interaction (via collision or trigger)
+##### 3.3.2 Collision based interaction (via collision or trigger) 
+* located at `Assets/bHaptics/QuestIntegration/Scenes/2. pointing Example.unity`
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/nbi0LhzIo9Q/0.jpg)](http://www.youtube.com/watch?v=nbi0LhzIo9Q)
-* Yotube video https://youtu.be/nbi0LhzIo9Q
+
+
