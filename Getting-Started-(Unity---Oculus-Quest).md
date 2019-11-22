@@ -101,10 +101,13 @@
 ##### 3.3.1 Pointing based interaction (via raycasting) 
 * located at `Assets/bHaptics/QuestIntegration/Scenes/1. Collision Example.unity`
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3gNBfKqrS3Q/0.jpg)](http://www.youtube.com/watch?v=3gNBfKqrS3Q)
+* http://www.youtube.com/watch?v=3gNBfKqrS3Q
 
 
 ##### 3.3.2 Collision based interaction (via collision or trigger) 
 * located at `Assets/bHaptics/QuestIntegration/Scenes/2. pointing Example.unity`
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/nbi0LhzIo9Q/0.jpg)](http://www.youtube.com/watch?v=nbi0LhzIo9Q)
+
+* http://www.youtube.com/watch?v=nbi0LhzIo9Q
 
 
