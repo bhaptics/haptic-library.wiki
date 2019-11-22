@@ -1,12 +1,12 @@
 ### 1. How to set up 
-* Prerequisite: Oculuse Integration Plugin(https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) 
+* Prerequisite: Oculus Integration Plugin(https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) 
 #### 1.1. Download bHaptics Haptic Plugin from Unity Asset Store.
 
 (https://assetstore.unity.com/packages/tools/integration/bhaptics-haptic-plugin-76647)
-#### 1.2. Import all the bHaptics Plugins files to your project.
+#### 1.2. Import all the bHaptics Plugin's files to your project.
 
 #### 1.3 Setup AndroidManifest.xml (This is for the bluetooth permission)
-* If you don't have one, make new file to the path `Assets/Plugins/Android/AndroidManifest.xml` .
+* If you don't have one, make a new file to the path `Assets/Plugins/Android/AndroidManifest.xml` .
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -43,7 +43,7 @@
 
 ```
 
-* Or, just add below into your AndroidManifest.xml
+* Or, just add the following into your AndroidManifest.xml
 ```
 <manifest>
     <!--Bluetooth related permissions to connect bHaptics devices. -->
@@ -60,41 +60,36 @@
 
 
 #### 1.4 Build Setting 
-* Change build setting to Android to enable the bHaptics Widget 
+* Change the build setting to Android to enable the bHaptics Widget.
 
 ![image](https://user-images.githubusercontent.com/1837913/69311693-4adba300-0c70-11ea-8b66-7280718e415a.png)
 
-* The bHaptics Widget manages pairing of bHaptics Devices in Android devices including Oculus Quest
+* The bHaptics Widget manages the pairing of bHaptics Devices with Android devices, including Oculus Quest.
 
 ![image](https://user-images.githubusercontent.com/1837913/69312647-e40bb900-0c72-11ea-9384-346a100a692b.png)
 
 
 ### 2. How to develop
 #### 2.1. [bHapticsManager] 
-* Add [bHapticsManager] prefab in to your scene. 
+* Add the [bHapticsManager] prefab to your scene. 
 
-> [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' foler. 
+> [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' folder. 
 > ![image](https://user-images.githubusercontent.com/1837913/69308000-c4729180-0c6e-11ea-8d44-86d6c7813601.png)
 
-#### 2.2. Add haptic feedback patterns into your game.
+#### 2.2. Adding haptic feedback patterns to your game.
 * Please refer to Section 4(How to use) : https://github.com/bhaptics/haptic-library/tree/master/samples/unity-plugin
 
 
-#### 2.3. How to connect bHaptics devices in the Oculus Quest (bHaptics Widget)
-* The overview of the bHaptics widget is as below.
+#### 2.3. How to connect bHaptics devices with the Oculus Quest (via bHaptics Widget)
+* The overview of the bHaptics widget is as follows.
 
 ![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
 
-* Adjust the position and scale of the [bHaptics Manager] to locate the desired position of `the bHaptics widget` game object.
+* To place the in-game location of the widget, adjust the position and scale of the [bHapticsManager] and the widget will be spawned underneath it. Ensure that it is in a position where the user can easily see and interact with it.
 
-* Add UI/EventSystem into your scene to trigger event to the bHaptics widget.
+* Add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
 
 ![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
-
-
-
-
-
 
 
 
