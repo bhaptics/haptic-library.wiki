@@ -121,6 +121,6 @@
 
 
 ### 4. Optimization
-* Turn off visualization on BhapticsManager
+* Turn off `visualize feedback` on BhapticsManager
 
 visualization is only for dev purpose, so turn off for your production build. 
