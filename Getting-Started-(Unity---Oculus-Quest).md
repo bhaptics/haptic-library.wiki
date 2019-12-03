@@ -7,6 +7,7 @@
 
 #### 1.3 Setup AndroidManifest.xml (This is for the bluetooth permission)
 * If you don't have one, make a new file to the path `Assets/Plugins/Android/AndroidManifest.xml` .
+* If you don't want to require files permission, you can delete ' READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE' permission. However, bluetooth permission is always required to work with bHaptics devices.
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -109,5 +110,14 @@
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/nbi0LhzIo9Q/0.jpg)](http://www.youtube.com/watch?v=nbi0LhzIo9Q)
 
 * http://www.youtube.com/watch?v=nbi0LhzIo9Q
+
+
+##### 3.3.3 Custom UI : you can make your own UI
+* located at `Assets/ThrillOfTheFight_DemoUI/ui demo.unity`
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/PrqN0G3_MJs/0.jpg)](http://www.youtube.com/watch?v=PrqN0G3_MJs)
+
+* http://www.youtube.com/watch?v=nbi0LhzIo9Q
+
 
 
