@@ -19,7 +19,7 @@
 
   * 3.2 Add BhapticsAVProVideo.cs to your MediaPlayer GameObject and setup TactSource as below
 ![image](https://user-images.githubusercontent.com/1837913/74003834-53ae5c00-49b7-11ea-8504-4625ed2c48f8.png)
-  * 3.3 Now every thing is done!
+  * 3.3 Now everything is done!
 
 
 
