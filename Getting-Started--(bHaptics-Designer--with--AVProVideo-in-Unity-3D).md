@@ -11,7 +11,7 @@
 * For more tutorial, please check [here](https://www.youtube.com/watch?v=Pyq9GHdchzc). (sorry for outdated tutorial) 
 
 ### 3. Sync the haptic file with video in Unity 
-* Import AVProSample.unitypackage 
+* Import BhapticsAVProVideoExample.unitypackage (Located at /Assets/bHapticsManager/Examples/ExamplePackages/BhapticsAVProVideoExample.unitypackage)
 * Sample Scene: bHapticsAVProVideo.unity (Located at Assets/bHaptics/AVProVideoSample/Scenes/bHapticsAVProVideo.unity)
 * In your existing project, 
   * 3.1 Add [bHapticsManager] Prefab 
