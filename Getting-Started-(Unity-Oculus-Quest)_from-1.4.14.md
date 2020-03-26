@@ -67,6 +67,7 @@
 * Add the [bHapticsManager] prefab to your scene. 
 
 > [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' folder. 
+> ![bHapticsManagerPrefab](/uploads/04571a25382b6483dda57dbd157272e2/bHapticsManagerPrefab.png)
 > ![image](https://user-images.githubusercontent.com/1837913/69308000-c4729180-0c6e-11ea-8d44-86d6c7813601.png)
 
 #### 2.2. Adding haptic feedback patterns to your game.
