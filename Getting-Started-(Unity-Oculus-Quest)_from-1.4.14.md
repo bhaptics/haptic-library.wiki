@@ -58,6 +58,7 @@
 ![image](https://user-images.githubusercontent.com/1837913/69311693-4adba300-0c70-11ea-8b66-7280718e415a.png)
 
 * The bHaptics Widget manages the pairing of bHaptics Devices with Android devices, including Oculus Quest.
+
 ![android widget](https://user-images.githubusercontent.com/15921608/77619043-bd3ff500-6f7a-11ea-8f11-8f4313d1887f.png)
 
 
