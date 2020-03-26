@@ -1,3 +1,5 @@
+## This document is for 1.4.14 previous versions 
+
 ### 1. How to set up 
 * Prerequisite: Oculus Integration Plugin(https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) 
 #### 1.1. Download bHaptics Haptic Plugin from Unity Asset Store.
