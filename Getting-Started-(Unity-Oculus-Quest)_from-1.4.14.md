@@ -58,8 +58,7 @@
 ![image](https://user-images.githubusercontent.com/1837913/69311693-4adba300-0c70-11ea-8b66-7280718e415a.png)
 
 * The bHaptics Widget manages the pairing of bHaptics Devices with Android devices, including Oculus Quest.
-
-![image](https://user-images.githubusercontent.com/1837913/69312647-e40bb900-0c72-11ea-9384-346a100a692b.png)
+![android widget](https://user-images.githubusercontent.com/15921608/77619043-bd3ff500-6f7a-11ea-8f11-8f4313d1887f.png)
 
 
 ### 2. How to setup in your scene
@@ -67,8 +66,7 @@
 * Add the [bHapticsManager] prefab to your scene. 
 
 > [bHapticsManager] is located at 'Assets/bHapticsManager/Prefabs' folder. 
-> ![bHapticsManagerPrefab](/uploads/04571a25382b6483dda57dbd157272e2/bHapticsManagerPrefab.png)
-> ![image](https://user-images.githubusercontent.com/1837913/69308000-c4729180-0c6e-11ea-8d44-86d6c7813601.png)
+> ![bHapticsManagerPrefab](https://user-images.githubusercontent.com/15921608/77615850-acd84c00-6f73-11ea-9371-2d590752f5d3.png)
 
 #### 2.2. Adding haptic feedback patterns to your game.
 * Please refer to Section 4(How to use) : https://github.com/bhaptics/haptic-library/tree/master/samples/unity-plugin
@@ -78,16 +76,18 @@
 * You can manage pairing and connection with bHaptics devices via bHaptics Widget
 * The overview of the bHaptics widget is as follows.
 
-![image](https://user-images.githubusercontent.com/1837913/69314151-bf194500-0c76-11ea-9971-201043b5827d.png)
+![widget_Explain](https://user-images.githubusercontent.com/15921608/77619660-0a709680-6f7c-11ea-888b-e7f36156ccfa.png)
 
-#### 3.1. To place the in-game location of the widget, adjust the position and scale of the [bHapticsManager] and the widget will be spawned underneath it. Ensure that it is in a position where the user can easily see and interact with it.
+#### 3.1. [bHapticsAndroidWidget]
+* Add the [bHapticsAndroidWidget] prefab to your scene.
 
-![image](https://user-images.githubusercontent.com/1837913/69388779-5cbf5380-0d0d-11ea-8e23-7aee667ba540.png)
+> [bHapticsAndroidWidget] is located at 'Assets/bHapticsManager/Prefabs/Android/Widget' folder.
+![AndroidWidget](https://user-images.githubusercontent.com/15921608/77620760-6c320000-6f7e-11ea-9ad5-ec80aefc35ff.png)
 
 
 #### 3.2. If you don't have one, add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
 
-![image](https://user-images.githubusercontent.com/1837913/69315476-f4736200-0c79-11ea-8cd0-372dee26f248.png)
+![eventSystem](https://user-images.githubusercontent.com/15921608/77620853-a26f7f80-6f7e-11ea-82f1-dc5b4ce5583e.png)
 
 #### 3.3. Triggering buttons in the scene
 * You can download the example package file(https://github.com/bhaptics/quest-unity-example/releases/tag/0.1), or check out github (https://github.com/bhaptics/quest-unity-example)
