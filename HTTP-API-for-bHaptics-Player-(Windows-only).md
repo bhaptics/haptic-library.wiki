@@ -50,3 +50,60 @@ http://localhost:15881/v1/api/ping?id={}
 ```
 http://localhost:15881/v1/api/unpairAll
 ```
+
+
+### 6. Get configurations of audio to haptic
+* `Supported from bhaptics player 1.6.0`
+
+* Request
+```
+http://localhost:15881/v1/api/audio-to-haptic/configurations
+
+```
+
+* Response 
+```
+[
+{"id":"c4c44fba-be6d-bc35-7580-ecbf2d1f4355","name":"Pop"},
+{"id":"9bc87dec-56c5-f116-f199-aea369040127","name":"Bass"},
+{"id":"15e0e6c7-ee75-c52b-7893-249b96186d51","name":"PUBG"},
+{"id":"b3feb930-6b3c-f6ee-a892-760c9f915d22","name":"OVERWATCH"},
+{"id":"4ea8a539-4dd7-3e14-9f00-7c44c625b0dc","name":"RainbowSix"},
+{"id":"f4c36cfc-7386-9107-c6f6-3d13e2fd8353","name":"CounterStrike"},
+...]
+```
+
+
+### 7. Turn on audio-to-haptic
+
+* `Supported from bhaptics player 1.6.0`
+* conf-index is optional parameter and you can select the configuration of audio-to-haptic. If you want to select `Beat Saber`, for example, you can set `conf-index=8`
+
+* Request
+```
+http://localhost:15881/v1/api/audio-to-haptic/on?conf-index={index-of-conf}
+```
+
+* Response 
+```
+success
+```
+
+
+
+
+### 8. Turn off audio-to-haptic
+* `Supported from bhaptics player 1.6.0`
+
+* Request
+```
+http://localhost:15881/v1/api/audio-to-haptic/off
+```
+
+* Response 
+```
+success
+```
+
+
+
