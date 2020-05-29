@@ -1,4 +1,4 @@
-# 1 hour Application Guide 
+# 30 minutes Application Guide 
 
 
 ## 1. Download bHaptics player and connect the gears (5min) 
@@ -10,7 +10,7 @@
 
 ![gif](https://user-images.githubusercontent.com/1837913/83234913-06573400-a1cc-11ea-844d-33e43e9a505c.gif)
 
-## 3. Add [bHaptics Manager] Prefab (4min) 
+## 3. Add [bHaptics Manager] Prefab (5min) 
 
 Add the [bHaptics Manager] Prefab to your scene. 
 
@@ -39,7 +39,7 @@ Tutorial for designer https://youtu.be/Pyq9GHdchzc
 ```
 
 
-## 5. Apply to your script by adding ``ONE LINE OF CODE`` (1min) 
+## 5. Apply to your script by adding ``ONE LINE OF CODE`` (10min) 
  
 ```
 GetComponent<TactSource>().Play(); 
