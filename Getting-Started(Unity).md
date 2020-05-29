@@ -29,8 +29,7 @@ Add the [bHaptics Manager] Prefab to your scene.
 
 ![gif](https://user-images.githubusercontent.com/1837913/83233783-330a4c00-a1ca-11ea-9790-f46d215c58c6.gif) 
 
-
-* You can find over 200 different haptic patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master). 
+* You can find over 200 different haptic feedback files/patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master). 
 `Or` you can make your own pattern using bHaptics designer.
 
 ```
