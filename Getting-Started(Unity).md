@@ -7,7 +7,8 @@
 
 ## 2. Download and import SDK (5min) 
 * https://assetstore.unity.com/packages/tools/integration/bhaptics-haptic-plugin-76647
-![image](https://user-images.githubusercontent.com/1837913/83231392-621ebe80-a1c6-11ea-91f1-6c10db4c417e.png)
+
+![gif](https://user-images.githubusercontent.com/1837913/83234913-06573400-a1cc-11ea-844d-33e43e9a505c.gif)
 
 ## 3. Add [bHaptics Manager] Prefab (4min) 
 
@@ -19,54 +20,32 @@ Add the [bHaptics Manager] Prefab to your scene.
 
 
 ## 4. Add TactSource  (5min) 
+* Add TactSource to the GameObject in the inspector 
+* Then select the haptic pattern you want to use. 
 
-Add TactSource to the GameObject in the inspector 
-You can select FeedbackType in the inspector 
+![gif](https://user-images.githubusercontent.com/1837913/83233112-30f3bd80-a1c9-11ea-8abe-cc8518e87c55.gif)
 
- 
+* On unity play mode, `Play` button will show up to test haptic patterns. 
 
-5.1 FeedbackType(DotMode, PathMode) [10min] 
+![gif](https://user-images.githubusercontent.com/1837913/83233783-330a4c00-a1ca-11ea-9790-f46d215c58c6.gif) 
 
-Specify position, motors to be vibrated and duration in milliseconds. 
 
-![image](https://user-images.githubusercontent.com/1837913/83230260-71047180-a1c4-11ea-9a74-d52630d0eb19.png)
+* If you still can't find the pattern you want, you can download more haptic patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master). 
+`Or` you can make your own pattern using bHaptics designer.
 
- 
+```
+Designer https://designer.bhaptics.com
+Tutorial for designer https://youtu.be/Pyq9GHdchzc
+```
 
-5.2 FeedbackType(TactFile) [10min] 
 
-Specify tact file(generated from bHaptics Designer) 
-
-Duration Multiplier: change duration of haptic feedback dynamically. 
-
-Intensity Multiplier: change intensity of haptic feedback dynamically. 
-
-Angle(X) and Offset(Y): change location of haptic feedback dynamically. 
-This allows you to make only one tact file effect and then reuse it at any location. 
-Only for the Tactot. 
-
-image 
-
- 
-
-Apply to your script by adding ``ONE LINE OF CODE`` (1min) 
-
+## 5. Apply to your script by adding ``ONE LINE OF CODE`` (1min) 
  
 ```
 GetComponent<TactSource>().Play(); 
 ```
- 
-## Download and Select sample haptic files (15 min)  
-* Download haptic patterns example files containing over 200 haptic patterns. 
-* Select and Download the best patterns for your game. 
 
-https://codeload.github.com/bhaptics/haptic-guide/zip/master 
+![gif](https://user-images.githubusercontent.com/1837913/83235305-a3b26800-a1cc-11ea-9fcb-721d2f9c9b70.gif)
 
-
-If you still can’t find best haptic patterns from the library, you can click and drag to make your own pattern using bHaptics designer.  
-
-    Link https://designer.bhaptics.com/ 
-
-    Tutorial https://youtu.be/Pyq9GHdchzc 
 
  
