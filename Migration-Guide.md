@@ -1,3 +1,9 @@
+# Unity SDK Migration Guide 
+
+(From 1.4.14 to 1.5.0)
+
+
+
 ### Delete BhapticsManager/, except haptic patterns. 
 
 ### 
