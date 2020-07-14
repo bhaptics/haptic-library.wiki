@@ -5,7 +5,7 @@
 
 
 
-* Codes
+* HapticPlayer -> IHapic
 
 ```
 // AS IS
@@ -17,6 +17,15 @@ BhapticsManager.GetHaptic().IsActive(Bhaptics.Tact.PositionType.Head);
 
 ```
 
+* AndroidWidget_DeviceManager -> BhapticsAndroidManager
+```
+// AS IS
+AndroidWidget_DeviceManager.Instance.Ping()
+
+// TO BE
+BhapticsAndroidManager.Ping()
+
+```
 
 ### Migration from 1.4.4
 * Tact File setting may be broken. Please reconnect the tact file in TactSource.
