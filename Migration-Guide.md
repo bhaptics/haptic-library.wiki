@@ -1,14 +1,11 @@
-# Unity SDK Migration Guide 
-
-(From 1.4.14 to 1.5.0)
+### Unity SDK Migration Guide 1.4 to 1.5
 
 
-
-### Delete BhapticsManager/, except haptic patterns. 
-
-### 
+* Delete BhapticsManager/, except haptic pattern files. 
 
 
+
+* Codes
 
 ```
 // AS IS
@@ -18,4 +15,53 @@ BhapticsManager.HapticPlayer.IsActive(Bhaptics.Tact.PositionType.Head);
 // TO BE
 BhapticsManager.GetHaptic().IsActive(Bhaptics.Tact.PositionType.Head);
 
+```
+
+
+### Migration from 1.4.4
+* Tact File setting may be broken. Please reconnect the tact file in TactSource.
+
+![image](https://user-images.githubusercontent.com/1837913/56008174-39afd880-5d16-11e9-8453-a88258296df6.png)
+
+
+### (2) Migration from 1.3.1
+
+* Namespace changed from Bhaptics.Tac to Bhaptics.Tact
+```
+Bhaptics.Tac --> Bhaptics.Tact 
+Bhaptics.Tac.Unity --> Bhaptics.Tact.Unity
+```
+
+### (3) Migration from 1.3.0
+```
+// from 
+BhapticsManager.HapticPlayer.SubmitRegistered("BowShoot");
+
+// to 
+BhapticsManager.HapticPlayer.SubmitRegistered(BhapticsManager.GetFeedbackId("BowShoot"));
+```
+
+### (4) Migration from 1.2.2 
+
+```
+// from 
+SubmitRegistered(string key, TransformOption option)
+
+// to 
+SubmitRegisteredVestRotation(string key, RotationOption option)
+
+// from
+SubmitRegistered(string key, float intensityRatio, float durationRatio)
+
+// to
+SubmitRegistered(string key, ScaleOption option) 
+```
+
+
+### (5) Migration from 1.0.3 to 1.0.4
+```
+var hapticPlayer = FindObjectOfType<BhapticsManager>().HapticPlayer();
+
+// To 
+var hapticPlayer = BhapticsManager.HapticPlayer;
 ```
