@@ -59,24 +59,21 @@ and you can select anything according to your taste.
 ![img](https://user-images.githubusercontent.com/1837913/87386363-46874000-c5db-11ea-9c8a-fea9f7d94f10.gif)
 
 
-#### 3.3. Triggering buttons in the scene
+### Triggering buttons in the scene
 * You can download the example package file(https://github.com/bhaptics/quest-unity-example/releases), or check out github (https://github.com/bhaptics/quest-unity-example)
 
-##### 3.3.1 Pointing based interaction (via raycasting) 
-* located at `Assets/bHaptics/QuestIntegration/Scenes/1. Collision Example.unity`
+##### 1. Collision based interaction (via collision or trigger) 
+* located at `Assets/BhapticsIntegration/QuestIntegration/Scenes/1. Collision Example.unity`
 
 ![img](https://user-images.githubusercontent.com/1837913/87384469-c9f26280-c5d6-11ea-874e-08d56ee42d31.gif)
 
 
-##### 3.3.2 Collision based interaction (via collision or trigger) 
-* located at `Assets/bHaptics/QuestIntegration/Scenes/2. pointing Example.unity`
+##### 2. Pointing based interaction (via raycasting) 
+* located at `Assets/BhapticsIntegration/QuestIntegration/Scenes/2. pointing Example.unity`
 
 ![img](https://user-images.githubusercontent.com/1837913/87384240-34ef6980-c5d6-11ea-81c6-7993406f7c39.gif)
 
-
-# Reference
-
-### You can make your own UI
+#### 3. You can make your own UI
 * located at `Assets/ThrillOfTheFight_DemoUI/ui demo.unity`
 
 ![img](https://user-images.githubusercontent.com/1837913/87384925-e5aa3880-c5d7-11ea-9e7a-825d89b4977d.gif)
