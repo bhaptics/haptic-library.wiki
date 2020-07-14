@@ -2,8 +2,8 @@
 
 ### Before starting
 * Prerequisite: [Oculus Integration Plugin](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) 
-* Check out [Getting Started Guide](https://github.com/bhaptics/haptic-library/wiki/Unity-Getting-Started)
-* **Caution!!** This guide is assuming that all the setting in `Getting Started` is setup as below.
+* Set up the scene with the guide. [Getting Started Guide](https://github.com/bhaptics/haptic-library/wiki/Unity-Getting-Started)
+* **Caution!!** This document is assuming that all the setting in `Getting Started` is setup as below.
 
 ![image](https://user-images.githubusercontent.com/1837913/87379765-f3f25780-c5cb-11ea-9e50-b32309acf7b1.png)
 
@@ -35,9 +35,13 @@
 * Pairing and connecting with bHaptics devices managed by `bHaptics Widget`.
 * The overview of the bHaptics widget is as follows.
 
-![widget_Explain](https://user-images.githubusercontent.com/15921608/77619660-0a709680-6f7c-11ea-888b-e7f36156ccfa.png)
+![image](https://user-images.githubusercontent.com/1837913/87386429-6c144980-c5db-11ea-976c-d50573c86ce2.png)
 
-* We have four types of the Bhaptics widget and you can select anything according to your taste.
+
+
+
+* We have four types of the Bhaptics widget located at `Assets/Bhaptics/SDK/Prefabs/Android` 
+and you can select anything according to your taste.
 
 ```
 [bHapticsAndroidWidget-Dark]
@@ -47,21 +51,16 @@
 ```
 ![image](https://user-images.githubusercontent.com/1837913/87383764-1b99ed80-c5d5-11ea-899c-19bbee1d7b5c.png)
 
+![img](https://user-images.githubusercontent.com/1837913/87386526-a1b93280-c5db-11ea-914d-9dccd090c735.gif)
 
 
-#### 3.1. [bHapticsAndroidWidget]
-* Add the [bHapticsAndroidWidget] prefab to your scene.
+* **Caution** If you don't have event system in your scene, add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
 
-> [bHapticsAndroidWidget] is located at 'Assets/bHapticsManager/Prefabs/Android/Widget' folder.
-![AndroidWidget](https://user-images.githubusercontent.com/15921608/77620760-6c320000-6f7e-11ea-9ad5-ec80aefc35ff.png)
+![img](https://user-images.githubusercontent.com/1837913/87386363-46874000-c5db-11ea-9c8a-fea9f7d94f10.gif)
 
-
-#### 3.2. If you don't have one, add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
-
-![eventSystem](https://user-images.githubusercontent.com/15921608/77620853-a26f7f80-6f7e-11ea-82f1-dc5b4ce5583e.png)
 
 #### 3.3. Triggering buttons in the scene
-* You can download the example package file(https://github.com/bhaptics/quest-unity-example/releases/tag/0.1), or check out github (https://github.com/bhaptics/quest-unity-example)
+* You can download the example package file(https://github.com/bhaptics/quest-unity-example/releases), or check out github (https://github.com/bhaptics/quest-unity-example)
 
 ##### 3.3.1 Pointing based interaction (via raycasting) 
 * located at `Assets/bHaptics/QuestIntegration/Scenes/1. Collision Example.unity`
