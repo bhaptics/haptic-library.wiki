@@ -31,7 +31,9 @@
 ![img](https://user-images.githubusercontent.com/1837913/87300910-a6cda180-c549-11ea-9d34-c3ab931032ff.gif)
 
 
-* For debugging, let's add [bHapticsVisualizer] located at `Assets/Bhaptics/SDK/Prefabs`
+* **[Optional]** If you don't have devices, you can use [bHapticsVisualizer] for checking current haptic patterns. 
+
+[bHapticsVisualizer] located at `Assets/Bhaptics/SDK/Prefabs`
 
 ![img](https://user-images.githubusercontent.com/1837913/87301232-29eef780-c54a-11ea-9b73-a745995016b9.gif) 
 
