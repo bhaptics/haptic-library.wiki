@@ -10,7 +10,7 @@
 
 ![gif](https://user-images.githubusercontent.com/1837913/83234913-06573400-a1cc-11ea-844d-33e43e9a505c.gif)
 
-### 3. Try haptic patterns provided in the SDK. (10 min) 
+### 3. Try haptic patterns provided in the SDK. (5 min) 
 * Haptic pattern assets are located in Assets/Bhaptics/HapticPatterns and you can test it by just clicking `Play` button!
 
 ![img](https://user-images.githubusercontent.com/1837913/87137399-c9f11a80-c2d7-11ea-9dd3-28c79744b16f.gif)
@@ -37,7 +37,7 @@
 
 
 
-### 5. Let's add haptic!  (5min) 
+### 5. Let's add haptic!  (10 min) 
 * Add haptic patterns using `HapticSource` 
 
 If you set `play on awake` to true, it will turn on haptic feedback
