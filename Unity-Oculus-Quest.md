@@ -74,8 +74,3 @@
 
 * http://www.youtube.com/watch?v=nbi0LhzIo9Q
 
-
-### 4. Optimization
-* Turn off `visualize feedback` on BhapticsManager
-
-visualization is only for dev purpose, so turn off for your production build. 
