@@ -1,5 +1,7 @@
 # 30 minutes Application Guide 
 
+* Video Turial: https://www.youtube.com/watch?v=21xG4jDgJJE
+
 
 ### 1. Download bHaptics player and connect the gears (5min) 
 * https://www.bhaptics.com/support/quickstart/ 
