@@ -1,4 +1,6 @@
 
+* Video Tutorial: https://www.youtube.com/watch?v=H9-ascLEI70
+
 ### Before starting
 * Prerequisite: [Oculus Integration Plugin](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) 
 * Set up the scene with the guide. [Getting Started Guide](https://github.com/bhaptics/haptic-library/wiki/Unity-Getting-Started)
