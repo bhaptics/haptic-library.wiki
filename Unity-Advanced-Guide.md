@@ -1,5 +1,7 @@
 # Generating dynamic haptic patterns from the haptic pattern files. (Tactot)
 
+* Video Tutorial: https://www.youtube.com/watch?v=C7ysf4mKWqQ
+
 * By changing the option in the inspector, a dynamic haptic pattern is generated.
 
 ![image](https://user-images.githubusercontent.com/1837913/87404336-f9b26200-c5f8-11ea-9098-8b796ba3ac11.png)
