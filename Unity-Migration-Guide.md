@@ -1,3 +1,24 @@
+### Unity SDK Migration Guide 1.5.1 to 1.5.2
+* **`For smooth migration, it's recommended to Delete Assets\Bhaptics\SDK folder. (If it cannot be deleted, restart Unity.)`**
+
+* IsActive -> IsConnect
+```
+// AS IS
+BhapticsManager.GetHaptic().IsActive(Bhaptics.Tact.PositionType.Head);
+
+// TO BE
+BhapticsManager.GetHaptic().IsConnect(Bhaptics.Tact.PositionType.Head);
+```
+
+* public enum Pos (in SimpleHapticClip.cs) -> public enum HapticClipPositionType (in HapticClip.cs)
+```
+// AS IS
+Pos position = Pos.VestFront;
+
+// TO BE
+HapticClipPositionType position = HapticClipPositionType.VestFront;
+```
+
 ### Unity SDK Migration Guide 1.4 to 1.5
 
 
@@ -11,10 +32,8 @@
 // AS IS
 BhapticsManager.HapticPlayer.IsActive(Bhaptics.Tact.PositionType.Head);
 
-
 // TO BE
 BhapticsManager.GetHaptic().IsActive(Bhaptics.Tact.PositionType.Head);
-
 ```
 
 * AndroidWidget_DeviceManager -> BhapticsAndroidManager
@@ -24,7 +43,6 @@ AndroidWidget_DeviceManager.Instance.Ping()
 
 // TO BE
 BhapticsAndroidManager.Ping()
-
 ```
 
 ### Migration from 1.4.4
