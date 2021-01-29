@@ -1,6 +1,6 @@
 ## Firmware update manually (IN MOST CASES, YOU DON'T NEED TO USE THIS PROGRAM!!!!!)
 ### Download Firmware update program  
-* https://github.com/bhaptics/haptic-library/releases/download/tac-1.5.1/firmware-updater_v0.1.zip
+* https://github.com/bhaptics/haptic-library/releases/download/tac-1.5.2/firmware-updater_v0.2.zip
 * execute firmware-updater.exe
 
 ### How to use firmware-updater.exe 
