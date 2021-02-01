@@ -11,5 +11,3 @@
 * For the tactosy for hand http://release.bhaptics.com/tactosyh/tactosyH-1.00.zip
 * For the tactosy for foot http://release.bhaptics.com/tactosyf/tactosyF-1.00.zip
 * For the tactal http://release.bhaptics.com/tactal/tactal-1.00.zip
-* For the tactot(DK3) http://release.bhaptics.com/tactot3/tactot3-1.02.zip
-* For old tactot(DK2): http://release.bhaptics.com/tactot2/tactot2-0.9.zip
