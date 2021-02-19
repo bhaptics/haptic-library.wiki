@@ -1,4 +1,8 @@
-### Unity SDK Migration Guide 1.5.1 to 1.5.2
+## Unity SDK Migration Guide 1.5.3 to 1.5.4
+* The latest version of the *.aar files in \Assets\Bhaptics\SDK\Plugins\Android\ is **1.10**.
+* Delete the previous version of the *.aar files. Otherwise, there will be a problem.
+
+## Unity SDK Migration Guide 1.5.1 to 1.5.2
 * **`For smooth migration, it's recommended to Delete Assets\Bhaptics\SDK folder. (If it cannot be deleted, restart Unity.)`**
 
 * IsActive -> IsConnect
@@ -19,7 +23,7 @@ Pos position = Pos.VestFront;
 HapticClipPositionType position = HapticClipPositionType.VestFront;
 ```
 
-### Unity SDK Migration Guide 1.4 to 1.5
+## Unity SDK Migration Guide 1.4 to 1.5
 
 
 * Delete BhapticsManager/, except haptic pattern files. 
@@ -45,13 +49,13 @@ AndroidWidget_DeviceManager.Instance.Ping()
 BhapticsAndroidManager.Ping()
 ```
 
-### Migration from 1.4.4
+## Unity SDK Migration Guide from 1.4.4
 * Tact File setting may be broken. Please reconnect the tact file in TactSource.
 
 ![image](https://user-images.githubusercontent.com/1837913/56008174-39afd880-5d16-11e9-8453-a88258296df6.png)
 
 
-### (2) Migration from 1.3.1
+## Unity SDK Migration Guide from 1.3.1
 
 * Namespace changed from Bhaptics.Tac to Bhaptics.Tact
 ```
@@ -59,7 +63,7 @@ Bhaptics.Tac --> Bhaptics.Tact
 Bhaptics.Tac.Unity --> Bhaptics.Tact.Unity
 ```
 
-### (3) Migration from 1.3.0
+## Unity SDK Migration Guide from 1.3.0
 ```
 // from 
 BhapticsManager.HapticPlayer.SubmitRegistered("BowShoot");
@@ -68,7 +72,7 @@ BhapticsManager.HapticPlayer.SubmitRegistered("BowShoot");
 BhapticsManager.HapticPlayer.SubmitRegistered(BhapticsManager.GetFeedbackId("BowShoot"));
 ```
 
-### (4) Migration from 1.2.2 
+## Unity SDK Migration Guide from 1.2.2 
 
 ```
 // from 
@@ -85,7 +89,7 @@ SubmitRegistered(string key, ScaleOption option)
 ```
 
 
-### (5) Migration from 1.0.3 to 1.0.4
+## Unity SDK Migration Guide 1.0.3 to 1.0.4
 ```
 var hapticPlayer = FindObjectOfType<BhapticsManager>().HapticPlayer();
 
