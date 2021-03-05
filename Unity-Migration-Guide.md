@@ -1,3 +1,7 @@
+## Unity SDK Migration Guide 1.5.* to 1.5.5
+* The *.aar files are **no longer** contains a version.(ex: bhaptics_ble.aar, bhaptics_commons.aar)
+* Delete the previous version of the *.aar files. Otherwise, there will be a problem.
+
 ## Unity SDK Migration Guide 1.5.3 to 1.5.4
 * The latest version of the *.aar files in \Assets\Bhaptics\SDK\Plugins\Android\ is **1.10**.
 * Delete the previous version of the *.aar files. Otherwise, there will be a problem.
