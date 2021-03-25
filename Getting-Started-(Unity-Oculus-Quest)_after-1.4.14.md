@@ -51,6 +51,10 @@
 </manifest>
 ```
 
+* Our devices are Bluetooth LE devices and requires those 4 permissions from android documentation
+  * https://developer.android.com/guide/topics/connectivity/bluetooth-le
+  * https://developer.android.com/reference/android/bluetooth/le/BluetoothLeScanner --> `startScan` requires two Location permissions.
+  
 
 #### 1.4 Build Setting 
 * Change the build setting to Android to enable the bHaptics Widget.
