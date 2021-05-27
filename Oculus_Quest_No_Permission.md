@@ -15,5 +15,6 @@
 
 ### 3. Check useOnlyBackground
 * BhapticsConfig is located at Assets/Bhaptics/SDK/Resources/
+
 ![image](https://user-images.githubusercontent.com/1837913/119832031-c8086800-bf38-11eb-90f3-2d9221c1ea5d.png)
 
