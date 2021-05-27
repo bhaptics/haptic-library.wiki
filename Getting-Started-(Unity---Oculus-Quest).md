@@ -16,11 +16,6 @@
     package="com.unity3d.player"
     android:versionCode="1"
     android:versionName="1.0" >
-
-    <uses-sdk
-        android:minSdkVersion="19"
-        android:targetSdkVersion="23" />
-
     <application
       android:allowBackup="true"
       android:label="@string/app_name"
