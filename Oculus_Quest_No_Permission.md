@@ -4,7 +4,7 @@
 * Currently SideQuest version is here. https://sidequestvr.com/app/3165/bhaptics-vr-player
 
 ## SDK
-* version from 1.5.8 (https://github.com/bhaptics/haptic-library/releases/download/v1.5.8/tac-1.5.8-rc2.unitypackage)
+* version from 1.5.8 (https://github.com/bhaptics/haptic-library/releases/download/v1.5.8/tac-1.5.8.unitypackage)
 
 ## Setup
 ### 1. Pair
