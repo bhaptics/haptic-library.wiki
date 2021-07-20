@@ -54,6 +54,7 @@
 * Add the [bHaptics] prefab to your scene.
 
 > [bHaptics] is located at 'Assets/Bhaptics/SDK/Prefabs' folder.
+* For more detail, please refer this [link](https://github.com/bhaptics/haptic-library/wiki/Getting-Started(Unity))
 
 #### 2.2. [bHapticsAndroidUI]
 * Add the [bHapticsAndroidUI] prefab to your scene.
@@ -61,8 +62,9 @@
 > 
 ![image](https://user-images.githubusercontent.com/1837913/126304524-ae138b2b-66da-4b3f-be16-bfef3e8d49c5.png)
 
-#### 2.3. If you don't have one, add the UI/EventSystem to your scene in order to trigger events with the bHaptics widget.
+#### 2.3. If you don't have one, add the UI/EventSystem to your scene in order to trigger events with [bHapticsAndroidUI].
 
-![eventSystem](https://user-images.githubusercontent.com/15921608/77620853-a26f7f80-6f7e-11ea-82f1-dc5b4ce5583e.png)
+![image](https://user-images.githubusercontent.com/1837913/126305752-7dbc57d7-08bb-499a-a7d4-87d96b0e2782.png)
 
-
+### 2.4. For more detail on interacting with [bHapticsAndroidUI], you can check the example package(BhapticsOculusExample).
+> the example package is located in  Assets/Bhaptics/SDK/Examples/ExamplePackages
