@@ -1,3 +1,8 @@
+## Unity SDK Migration Guide 1.5.9 to 1.6.0 - for Android
+* The location permission is no longer need. Just use Bluetooth pairing on Android.
+* [bHapticsAndroidWidget] prefab is changed to [bHapticsAndroidUI] prefab.
+* For more information, see [How to set up in the Oculus Quest](https://github.com/bhaptics/haptic-library/wiki/Getting-Started-(Unity-Oculus-Quest)).
+
 ## Unity SDK Migration Guide 1.5.* to 1.5.5
 * The *.aar files are **no longer** contains a version.(ex: bhaptics_ble.aar, bhaptics_commons.aar)
 * Delete the previous version of the *.aar files. Otherwise, there will be a problem.
