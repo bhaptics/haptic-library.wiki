@@ -1,11 +1,17 @@
 ### 1. How to set up
 * Prerequisite: Oculus Integration Plugin(https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022)
-#### 1.1. Download bHaptics Haptic Plugin from Unity Asset Store.
+#### 1.1 Pair your bHaptics gear to the Quest
+* Pair your TactSuit to your headset in the Oculus Quest settings.
+> (Settings > Experimental Features > Bluetooth Pairing)
+
+* Or download [bHaptics Player for Oculus Quest](https://www.bhaptics.com/support/download).
+
+#### 1.2. Download bHaptics Haptic Plugin from Unity Asset Store.
 
 (https://assetstore.unity.com/packages/tools/integration/bhaptics-haptic-plugin-76647)
-#### 1.2. Import all the bHaptics Plugin's files to your project.
+#### 1.3. Import all the bHaptics Plugin's files to your project.
 
-#### 1.3 Setup AndroidManifest.xml (This is for the bluetooth permission)
+#### 1.4 Setup AndroidManifest.xml (This is for the bluetooth permission)
 * If you don't have one, make a new file to the path `Assets/Plugins/Android/AndroidManifest.xml`.
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -43,7 +49,7 @@
 </manifest>
 ```
 
-#### 1.4 Build Setting
+#### 1.5 Build Setting
 * Change the build setting to Android to enable the bHaptics Widget.
 
 ![image](https://user-images.githubusercontent.com/1837913/126303022-43064dc7-7a25-441b-b106-ebf98c64f00b.png)
