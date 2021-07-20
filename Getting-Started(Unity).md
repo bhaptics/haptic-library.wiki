@@ -1,36 +1,37 @@
-# 30 minutes Application Guide 
+# 30 minutes Application Guide
 
 
-## 1. Download bHaptics player and connect the gears (5min) 
-* https://www.bhaptics.com/support/quickstart/ 
+## 1. Download bHaptics player and connect the gears (5min)
+* https://www.bhaptics.com/support/download
 
 
-## 2. Download and import SDK (5min) 
+## 2. Download and import SDK (5min)
 * https://assetstore.unity.com/packages/tools/integration/bhaptics-haptic-plugin-76647
 
 ![gif](https://user-images.githubusercontent.com/1837913/83234913-06573400-a1cc-11ea-844d-33e43e9a505c.gif)
 
-## 3. Add [bHaptics Manager] Prefab (5min) 
+## 3. Add [bHaptics] Prefab (5min)
 
-Add the [bHaptics Manager] Prefab to your scene. 
+Add the [bHaptics] Prefab to your scene.
 
-[bHaptics Manager] is located in Assets/bHapticsManager/Prefabs 
+[bHaptics] is located in Assets/Bhaptics/SDK/Prefabs
 
-![img](https://user-images.githubusercontent.com/1837913/83231957-4cf65f80-a1c7-11ea-946c-3bdd8d65d4d3.gif)
+![1](https://user-images.githubusercontent.com/1837913/126298907-227006a5-523f-4f00-b752-1326929643a6.gif)
 
 
-## 4. Add TactSource  (5min) 
-* Add TactSource to the GameObject in the inspector 
-* Then select the haptic pattern you want to use. 
 
-![gif](https://user-images.githubusercontent.com/1837913/83233112-30f3bd80-a1c9-11ea-8abe-cc8518e87c55.gif)
+## 4. Add HapticSource  (5min)
+* Add TactSource to the GameObject in the inspector
+* Then select the HapticClip you want to use.
 
-* On unity play mode, `Play` button will show up to test haptic patterns. 
+![2](https://user-images.githubusercontent.com/1837913/126299984-61edd27f-d14e-4bf3-907b-dfe6c7a645b1.gif)
 
-![gif](https://user-images.githubusercontent.com/1837913/83233783-330a4c00-a1ca-11ea-9790-f46d215c58c6.gif) 
+* You can test HapticClip files in the inspector. (in Assets/Bhaptics/HapticPatterns )
 
-* You can find over 200 different haptic feedback files/patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master). 
-`Or` you can make your own pattern using bHaptics designer.
+![3](https://user-images.githubusercontent.com/1837913/126300780-2936d36e-5cce-4a87-93e7-d5018d80da3e.gif)
+
+* You can find over 200 different haptic feedback files/patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master).
+  `Or` you can make your own pattern using bHaptics designer.
 
 ```
 Designer https://designer.bhaptics.com
@@ -38,13 +39,11 @@ Tutorial for designer https://youtu.be/Pyq9GHdchzc
 ```
 
 
-## 5. Apply to your script by adding ``ONE LINE OF CODE`` (10min) 
- 
+## 5. Apply to your script by adding ``ONE LINE OF CODE`` (10min)
+
 ```
-GetComponent<TactSource>().Play(); 
+GetComponent<HapticSource>().Play(); 
 ```
+![4](https://user-images.githubusercontent.com/1837913/126302307-d9185014-f0f0-4773-b641-bbe97a7c68b9.gif)
 
-![gif](https://user-images.githubusercontent.com/1837913/83235305-a3b26800-a1cc-11ea-9fcb-721d2f9c9b70.gif)
 
-
- 
