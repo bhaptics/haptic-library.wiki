@@ -3,7 +3,7 @@
 
 
 ### Download Firmware update program  
-* https://github.com/bhaptics/haptic-library/releases/download/tac-1.5.3/firmware-updater_v0.2.zip
+* https://github.com/bhaptics/haptic-library/releases/download/tac-1.6.1/firmware-updater_v0.3.zip
 * execute firmware-updater.exe
 
  
@@ -14,7 +14,7 @@
  
 
 ### Caution: select the firmware file as your device type:  
-* For the tactosy for arm http://release.bhaptics.com/tactosy2/tactosy2-1.00.zip
-* For the tactosy for hand http://release.bhaptics.com/tactosyh/tactosyH-1.00.zip
-* For the tactosy for foot http://release.bhaptics.com/tactosyf/tactosyF-1.00.zip
-* For the tactal http://release.bhaptics.com/tactal/tactal-1.00.zip
+* For the tactosy for arm http://release.bhaptics.com/v2-tactosy2/tactosy2-1.02.zip
+* For the tactosy for hand http://release.bhaptics.com/v2-tactosyh/tactosyH-1.02.zip
+* For the tactosy for foot http://release.bhaptics.com/v2-tactosyf/tactosyF-1.02.zip
+* For the tactal http://release.bhaptics.com/v2-tactal/tactal-1.02.zip
