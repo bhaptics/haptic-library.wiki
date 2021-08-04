@@ -107,3 +107,14 @@ success
 
 
 
+### 9. Enable/Diable device
+* `Supported from bhaptics player 1.6.0`
+
+* Request
+```
+http://localhost:15881/v1/api/enable?id={}
+http://localhost:15881/v1/api/disable?id={}
+```
+
+
+
