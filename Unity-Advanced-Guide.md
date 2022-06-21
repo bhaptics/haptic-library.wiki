@@ -1,4 +1,4 @@
-# Generating dynamic haptic patterns from the haptic pattern files. (Tactot)
+# Generating dynamic haptic patterns from the haptic pattern files. (TactSuit)
 
 * Video Tutorial: https://www.youtube.com/watch?v=C7ysf4mKWqQ
 
