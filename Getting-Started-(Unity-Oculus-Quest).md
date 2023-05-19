@@ -46,11 +46,11 @@
 
 * Or, just add the following into your AndroidManifest.xml
 ```
-<queries>
-    <package android:name="com.bhaptics.player" />
-</queries>
 
 <manifest>
+  <queries>
+    <package android:name="com.bhaptics.player" />
+  </queries>  
   <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
   <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
   <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
