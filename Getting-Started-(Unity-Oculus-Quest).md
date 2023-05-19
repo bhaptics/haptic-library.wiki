@@ -19,6 +19,9 @@
     package="com.unity3d.player"
     android:versionCode="1"
     android:versionName="1.0" >
+    <queries>
+        <package android:name="com.bhaptics.player" />  
+    </queries>
 
     <application
       android:allowBackup="true"
@@ -33,8 +36,9 @@
       </activity>
       <meta-data android:name="unityplayer.SkipPermissionsDialog" android:value="true" />
     </application>
-    <uses-permission android:name="android.permission.BLUETOOTH" />
-    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
     <uses-feature android:name="android.hardware.vr.headtracking" android:version="1" android:required="true" />
 </manifest>
 
@@ -42,10 +46,14 @@
 
 * Or, just add the following into your AndroidManifest.xml
 ```
+<queries>
+    <package android:name="com.bhaptics.player" />
+</queries>
+
 <manifest>
-    <!--Bluetooth related permissions to connect bHaptics devices. -->
-    <uses-permission android:name="android.permission.BLUETOOTH" />
-    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+  <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 </manifest>
 ```
 
