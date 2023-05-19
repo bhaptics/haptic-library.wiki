@@ -13,7 +13,7 @@
 
 #### 1.4 Setup AndroidManifest.xml (This is for the bluetooth permission)
 * If you don't have one, make a new file to the path `Assets/Plugins/Android/AndroidManifest.xml`.
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.unity3d.player"
@@ -45,7 +45,8 @@
 ```
 
 * Or, just add the following into your AndroidManifest.xml
-```
+
+```xml
 
 <manifest>
   <queries>
